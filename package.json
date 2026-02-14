@@ -1,0 +1,25 @@
+{
+  "name": "realestate-iq",
+  "version": "0.0.1",
+  "private": true,
+  "description": "RealEstateIQ – multi-step AI agent combining NAR knowledge with live MLS market data",
+  "scripts": {
+    "dev": "pnpm -r --parallel run dev",
+    "build": "pnpm -r run build",
+    "test": "pnpm -r run test",
+    "clean": "pnpm -r run clean",
+    "format": "biome format . --write",
+    "lint": "biome lint .",
+    "check": "biome check .",
+    "check:write": "biome check . --write",
+    "check:changed": "biome check --changed --write"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4"
+  },
+  "engines": {
+    "node": ">=20",
+    "pnpm": ">=9"
+  },
+  "packageManager": "pnpm@9.15.4"
+}
