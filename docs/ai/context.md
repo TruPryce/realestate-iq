@@ -27,7 +27,7 @@ Deliver a polished, demo-ready real estate AI agent for the Elastic Agent Builde
 4. Reflection pattern for response completeness
 5. Component-level evaluations for quality and latency
 
-This is NOT a generic chatbot.  
+This is NOT a generic chatbot.
 This is a real estate intelligence system combining professional knowledge with live market data.
 
 ---
